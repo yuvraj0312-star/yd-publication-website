@@ -54,19 +54,9 @@ export default function Contact() {
               Have a question about study material, the app, or want to become a campus ambassador? Reach out — we reply fast.
             </p>
             <div className="space-y-6">
-              <a href="https://wa.me/919537743279?text=Hi%20YD%20App%20team%2C%20my%20course%20is%20not%20unlocked.%0AName%3A%20%0ALogin%20email%3A%20%0A(Attaching%20screenshots%20of%20Payment%20ID%20and%20Order%20ID)" target="_blank" rel="noopener noreferrer" className="flex items-center gap-5 group" aria-label="Chat with us on WhatsApp at +91 95377 43279">
-                <div className="h-14 w-14 rounded-2xl bg-[#25D366] flex items-center justify-center text-white shrink-0 shadow-md group-hover:scale-105 transition-transform">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="h-7 w-7"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.72.98 1-3.63-.24-.37a9.82 9.82 0 0 1-1.5-5.24c0-5.43 4.42-9.85 9.86-9.85 2.63 0 5.1 1.03 6.96 2.89a9.78 9.78 0 0 1 2.88 6.97c0 5.43-4.42 9.85-9.85 9.85zm8.4-18.25A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.33.16 11.88c0 2.1.55 4.14 1.59 5.94L.06 24l6.3-1.65a11.87 11.87 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.88 0-3.18-1.24-6.16-3.49-8.4z"/></svg>
-                </div>
-                <div>
-                  <p className="text-sm text-muted-foreground mb-1">WhatsApp us</p>
-                  <p className="font-bold text-navy text-lg group-hover:text-primary transition-colors">+91 95377 43279</p>
-                </div>
-              </a>
               <div className="rounded-2xl border border-[#F2C94C] bg-[#FFF8E1] p-4 text-sm text-navy leading-relaxed">
                 <p className="font-bold mb-1">Facing a course unlocking issue?</p>
-                <p>We're sorry for the trouble. Kindly WhatsApp us your <span className="font-semibold">name</span>, the <span className="font-semibold">email ID you logged in with</span>, and screenshots of your <span className="font-semibold">Payment ID</span> and <span className="font-semibold">Order ID</span>. We'll try to resolve your issue within 24 hours.</p>
-                <p className="mt-2 text-xs font-semibold text-red-700">Any fraudulent activity will lead to legal action.</p>
+                <p>We're sorry for the trouble. Kindly email us at <a href="mailto:support@ydapp.in" className="font-semibold text-primary underline">support@ydapp.in</a> with your <span className="font-semibold">name</span>, the <span className="font-semibold">email ID you logged in with</span>, and screenshots of your <span className="font-semibold">Payment ID</span> and <span className="font-semibold">Order ID</span>. We'll try to resolve your issue within 24 hours.</p>
               </div>
               <div className="flex items-center gap-5">
                 <div className="h-14 w-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary shrink-0">
@@ -74,7 +64,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground mb-1">Email us</p>
-                  <p className="font-bold text-navy text-lg">support@ydapp.in</p>
+                  <a href="mailto:support@ydapp.in" className="font-bold text-navy text-lg hover:text-primary transition-colors">support@ydapp.in</a>
                 </div>
               </div>
               <div className="flex items-center gap-5">
