@@ -28,7 +28,8 @@ export default function Products() {
       <div className="mx-auto max-w-3xl flex flex-col gap-3.5">
         <div>
           <h2 className="font-display font-extrabold text-[26px] md:text-4xl leading-tight">Semester-wise B.Com Syllabus</h2>
-          <p className="text-sm md:text-base text-muted-foreground mt-1">Books, IMP Books and Past Papers (NEP)</p>
+          <p className="text-sm md:text-base text-muted-foreground mt-1">Books, IMP Books and Past Papers (NEP) · Updated for 2026–27</p>
+          <p className="text-xs font-semibold text-muted-foreground mt-1">Last updated: November 2026</p>
         </div>
 
         <label className="flex items-center gap-2.5 bg-soft rounded-2xl h-[50px] px-3.5 focus-within:ring-2 focus-within:ring-primary/40">
